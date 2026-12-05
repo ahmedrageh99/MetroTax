@@ -364,7 +364,9 @@
       <h2 id="contact-title">Book a Free Consultation</h2>
     </div>
     <div class="contact">
-      <form aria-label="Appointment request form" onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+      <form name="consultation" method="POST" data-netlify="true" aria-label="Appointment request form">
+  <input type="hidden" name="form-name" value="consultation" />
+
         <div class="row">
           <div>
             <label for="name">Full name</label>
