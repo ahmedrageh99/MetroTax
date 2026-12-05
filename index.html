@@ -364,9 +364,17 @@
       <h2 id="contact-title">Book a Free Consultation</h2>
     </div>
     <div class="contact">
-<form name="consultation" method="POST" data-netlify="true" action="/thank-you.html" aria-label="Appointment request form">
+<form name="consultation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" aria-label="Appointment request form">
+
 
   <input type="hidden" name="form-name" value="consultation" />
+
+<p hidden>
+  <label>
+    Do not fill this out:
+    <input name="bot-field" />
+  </label>
+</p>
 
         <div class="row">
           <div>
