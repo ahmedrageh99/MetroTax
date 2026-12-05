@@ -363,8 +363,7 @@
       <span class="kicker">Get started</span>
       <h2 id="contact-title">Book a Free Consultation</h2>
     </div>
-    <div class="contact">
-<form name="consultation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" aria-label="Appointment request form">
+    <div class="contact"><form name="consultation" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-netlify-recaptcha="true" action="/thank-you.html" aria-label="Appointment request form">
 
 
   <input type="hidden" name="form-name" value="consultation" />
@@ -429,6 +428,7 @@
 
           <div class="hint">Submitting this form does not create a tax advisor or attorney-client relationship.</div>
         </div>
+      <div data-netlify-recaptcha="true"></div>
         <div style="display:flex; gap:10px; align-items:center; margin-top:10px">
           <button class="cta" type="submit">Send Request</button>
           
