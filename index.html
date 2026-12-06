@@ -185,6 +185,42 @@
       .steps{grid-template-columns:1fr}
       .row{grid-template-columns:1fr}
     }
+  /* Mission and Vision Cards */
+
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+  align-items: stretch;
+}
+
+.mission-vision-grid .service {
+  padding: 24px;
+  background: #ffffff;
+  border-top: 4px solid #1f4fbf;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(11,36,71,0.08);
+}
+
+.mission-vision-grid h3 {
+  color: #0b2447;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.mission-vision-grid p {
+  line-height: 1.8;
+  color: #475569;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 640px) {
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+  }
+}
   </style>
 </head>
 <body>
@@ -287,7 +323,7 @@
     <p>We empower individuals, families, entrepreneurs, and diverse communities by simplifying complex processes and helping them access essential resources and opportunities.</p>
   </div>
 
-  <div class="grid" style="margin-top:18px">
+  <div class="mission-vision-grid">
 
     <article class="service">
       <h3>Our Mission</h3>
